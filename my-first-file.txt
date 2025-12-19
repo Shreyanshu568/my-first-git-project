@@ -1,1 +1,2 @@
 Hello, I'm learning Git.
+Learning Git is fun
